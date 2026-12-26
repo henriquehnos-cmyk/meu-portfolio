@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0f172a">
-  <title>Henrique Nunes | Desenvolvedor Freelancer</title>
+
+  <title>Henrique Nunes | Freelancer</title>
 
   <style>
     * {
@@ -24,43 +25,79 @@
       line-height: 1.6;
     }
 
+    /* CABEÇALHO */
+
     header {
       background: #0f172a;
       color: white;
       text-align: center;
-      padding: 55px 20px;
+      padding: 65px 20px;
     }
 
     header h1 {
-      font-size: 32px;
-      line-height: 1.25;
-      margin-bottom: 10px;
+      font-size: 34px;
+      margin-bottom: 12px;
+      line-height: 1.3;
     }
 
     header p {
+      font-size: 16px;
       margin: 5px 0;
+      color: #e2e8f0;
     }
+
+    /* BOTÕES */
+
+    .botao {
+      display: inline-block;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: bold;
+      margin: 12px 5px 0;
+      transition: 0.2s;
+    }
+
+    .botao:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+
+    .whatsapp {
+      background: #16c75a;
+      color: white;
+    }
+
+    .github {
+      background: #020617;
+      color: white;
+    }
+
+    /* CONTEÚDO */
 
     .container {
       width: 100%;
-      max-width: 900px;
+      max-width: 1000px;
       margin: 30px auto;
       padding: 0 20px;
     }
 
     section {
       background: white;
-      padding: 25px;
-      margin-bottom: 20px;
-      border-radius: 12px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+      padding: 30px;
+      margin-bottom: 22px;
+      border-radius: 14px;
+      box-shadow: 0 3px 14px rgba(0,0,0,0.05);
     }
 
     h2 {
-      color: #1d4ed8;
-      margin-bottom: 15px;
+      color: #0f172a;
       font-size: 24px;
-      line-height: 1.3;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      margin-bottom: 10px;
     }
 
     ul {
@@ -68,29 +105,44 @@
     }
 
     li {
-      margin-bottom: 10px;
+      margin-bottom: 9px;
     }
+
+    /* CONTATO */
+
+    .contato p {
+      margin-bottom: 12px;
+    }
+
+    .email {
+      color: #1d4ed8;
+      overflow-wrap: anywhere;
+    }
+
+    /* RODAPÉ */
 
     footer {
       background: #0f172a;
       color: white;
       text-align: center;
-      padding: 20px;
+      padding: 25px 15px;
       margin-top: 35px;
     }
 
-    /* ADAPTAÇÃO PARA CELULARES */
+    footer p {
+      margin: 5px 0;
+    }
+
+    /* CELULAR E TABLET */
 
     @media (max-width: 600px) {
 
       header {
-        padding: 38px 18px;
+        padding: 45px 18px;
       }
 
       header h1 {
-        font-size: clamp(23px, 6.5vw, 29px);
-        line-height: 1.25;
-        overflow-wrap: break-word;
+        font-size: 27px;
       }
 
       header p {
@@ -98,60 +150,49 @@
       }
 
       .container {
-        width: 100%;
-        padding: 0 14px;
-        margin: 20px auto;
+        padding: 0 15px;
+        margin: 22px auto;
       }
 
       section {
-        padding: 21px 18px;
-        margin-bottom: 16px;
+        padding: 23px 19px;
+        margin-bottom: 17px;
         border-radius: 12px;
       }
 
       h2 {
         font-size: 21px;
-        margin-bottom: 12px;
       }
 
       section p,
       section li {
         font-size: 15px;
-        line-height: 1.65;
       }
 
-      ul {
-        padding-left: 20px;
-      }
-
-      li {
-        margin-bottom: 9px;
+      .botao {
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        margin: 12px auto 0;
+        text-align: center;
       }
 
       footer {
-        padding: 18px 14px;
-        margin-top: 25px;
         font-size: 14px;
+        padding: 22px 12px;
       }
     }
 
-    /* CELULARES MUITO PEQUENOS */
+    /* CELULARES PEQUENOS */
 
     @media (max-width: 360px) {
-      header {
-        padding: 32px 14px;
-      }
 
       header h1 {
-        font-size: 23px;
-      }
-
-      .container {
-        padding: 0 11px;
+        font-size: 24px;
       }
 
       section {
-        padding: 18px 15px;
+        padding: 20px 16px;
       }
 
       h2 {
@@ -165,58 +206,107 @@
 
   <header>
     <h1>Henrique Nunes de Oliveira Santos</h1>
-    <p>Desenvolvedor Freelancer</p>
-    <p>Jaboticabal - SP</p>
-    <p>Telefone: +55 16 99262-2386</p>
-    <p>E-mail: henriquehnos@gmail.com</p>
+
+    <p>Desenvolvedor Freelancer | Jaboticabal - SP</p>
+
+    <p>Transformando ideias em soluções digitais.</p>
+
+    <a
+      class="botao whatsapp"
+      href="https://wa.me/5516992622386"
+      target="_blank"
+      rel="noopener noreferrer">
+      Fale comigo pelo WhatsApp
+    </a>
   </header>
 
   <main class="container">
 
     <section>
       <h2>Sobre mim</h2>
+
       <p>
-        Sou Henrique Nunes, desenvolvedor freelancer.
-        Trabalho com desenvolvimento de sites, programação em Python,
-        correção de erros e organização de projetos.
-        Meu objetivo é oferecer soluções digitais simples,
-        funcionais e bem organizadas.
+        Olá! Sou Henrique Nunes e estou disponível para
+        trabalhos freelancer de programação. Meu objetivo
+        é ajudar pessoas e empresas com soluções digitais
+        simples e eficientes.
       </p>
     </section>
 
     <section>
-      <h2>O que eu faço</h2>
+      <h2>Meus serviços</h2>
+
       <ul>
-        <li>Sites em HTML, CSS e JavaScript</li>
-        <li>Scripts e automações em Python</li>
-        <li>Correção de erros e revisão de código</li>
-        <li>Explicação de código passo a passo</li>
-        <li>Documentação e organização de projetos no GitHub</li>
+        <li>Criação de sites e páginas em HTML e CSS.</li>
+        <li>Desenvolvimento com JavaScript.</li>
+        <li>Scripts e automações em Python.</li>
+        <li>Correção de erros e revisão de código.</li>
+        <li>Organização e documentação de projetos.</li>
       </ul>
     </section>
 
     <section>
       <h2>Por que trabalhar comigo?</h2>
+
       <ul>
-        <li>Atendimento direto e objetivo.</li>
+        <li>Atendimento direto e personalizado.</li>
+        <li>Comunicação clara.</li>
         <li>Compromisso com cada projeto.</li>
-        <li>Organização e atenção aos detalhes.</li>
-        <li>Explicações claras durante o trabalho.</li>
-        <li>Soluções de acordo com a necessidade do cliente.</li>
+        <li>Preços negociados conforme o serviço.</li>
       </ul>
     </section>
 
     <section>
-      <h2>Entre em contato</h2>
-      <p><strong>Telefone:</strong> +55 16 99262-2386</p>
-      <p><strong>E-mail:</strong> henriquehnos@gmail.com</p>
-      <p><strong>Localização:</strong> Jaboticabal - SP</p>
+      <h2>Vamos trabalhar juntos?</h2>
+
+      <p>
+        Tem uma ideia ou precisa de ajuda com programação?
+        Entre em contato comigo!
+      </p>
+
+      <a
+        class="botao whatsapp"
+        href="https://wa.me/5516992622386"
+        target="_blank"
+        rel="noopener noreferrer">
+        Solicitar orçamento
+      </a>
+
+      <a
+        class="botao github"
+        href="https://github.com/henriquehnos-cmyk"
+        target="_blank"
+        rel="noopener noreferrer">
+        Meu GitHub
+      </a>
+    </section>
+
+    <section class="contato">
+      <h2>Contato</h2>
+
+      <p>
+        <strong>Telefone:</strong>
+        +55 16 99262-2386
+      </p>
+
+      <p>
+        <strong>E-mail:</strong>
+        <a class="email" href="mailto:henriquehnos@gmail.com">
+          henriquehnos@gmail.com
+        </a>
+      </p>
+
+      <p>
+        <strong>Localização:</strong>
+        Jaboticabal - SP
+      </p>
     </section>
 
   </main>
 
   <footer>
     <p>© 2026 Henrique Nunes. Todos os direitos reservados.</p>
+    <p>Jaboticabal - São Paulo</p>
   </footer>
 
 </body>
