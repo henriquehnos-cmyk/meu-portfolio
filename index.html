@@ -1,10 +1,345 @@
-<section>
-  <h2>Sobre mim</h2>
-  <p>
-    Sou Henrique Nunes, desenvolvedor freelancer.
-    Trabalho com desenvolvimento de sites, programação em Python,
-    correção de erros e organização de projetos.
-    Meu objetivo é oferecer soluções digitais simples,
-    funcionais e bem organizadas.
-  </p>
-</section>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Portfólio de Henrique Nunes, desenvolvedor freelancer.">
+  <title>Henrique Nunes | Desenvolvedor Freelancer</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #202938;
+      background: #f4f6fb;
+      line-height: 1.6;
+    }
+
+    .site-header,
+    .site-footer {
+      background: #101827;
+      color: #ffffff;
+    }
+
+    .header-inner,
+    main,
+    .footer-inner {
+      width: min(850px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 16px 0;
+    }
+
+    .logo {
+      color: #ffffff;
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: .2px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: #e5eaf3;
+      text-decoration: none;
+      font-size: .94rem;
+    }
+
+    nav a:hover {
+      color: #9bbcff;
+    }
+
+    main {
+      padding: 42px 0 56px;
+    }
+
+    .intro {
+      margin: 0 0 28px;
+      padding: 30px;
+      border-radius: 14px;
+      background: #ffffff;
+      box-shadow: 0 5px 20px rgba(16, 24, 39, .07);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: #4169a8;
+      font-size: .82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .09em;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      color: #101827;
+      font-size: clamp(2rem, 5vw, 2.7rem);
+      line-height: 1.15;
+    }
+
+    .intro p:last-child {
+      margin: 0;
+      color: #566174;
+      font-size: 1.05rem;
+    }
+
+    section.content-section {
+      margin-top: 28px;
+    }
+
+    .section-title {
+      margin: 0 0 16px;
+      color: #101827;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      min-width: 0;
+      padding: 22px;
+      background: #ffffff;
+      border: 1px solid #e7ebf2;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(16, 24, 39, .06);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      color: #172235;
+      font-size: 1.08rem;
+      line-height: 1.35;
+    }
+
+    .card p {
+      margin: 0;
+      color: #5b6575;
+    }
+
+    .why-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .why-item {
+      padding: 18px 20px;
+      background: #ffffff;
+      border-left: 4px solid #4169a8;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(16, 24, 39, .05);
+      color: #354155;
+    }
+
+    .contact-card {
+      padding: 26px;
+      background: #ffffff;
+      border: 1px solid #e7ebf2;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(16, 24, 39, .06);
+    }
+
+    .contact-card p {
+      margin: 0 0 16px;
+      color: #5b6575;
+    }
+
+    .contact-line {
+      margin-top: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-label {
+      display: block;
+      margin-bottom: 3px;
+      color: #697487;
+      font-size: .8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .contact-card a {
+      color: #24569d;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-card a:hover {
+      text-decoration: underline;
+    }
+
+    .site-footer {
+      padding: 20px 0;
+      text-align: center;
+      font-size: .9rem;
+      color: #d7deea;
+    }
+
+    .footer-inner {
+      margin: 0 auto;
+    }
+
+    /* Ajustes para telas pequenas: mantém as mesmas cores e o mesmo estilo,
+       apenas reorganiza os elementos para caberem na largura do celular. */
+    @media (max-width: 600px) {
+      .header-inner,
+      main,
+      .footer-inner {
+        width: calc(100% - 28px);
+      }
+
+      .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding: 18px 0;
+      }
+
+      nav {
+        width: 100%;
+        gap: 10px 16px;
+      }
+
+      nav a {
+        font-size: .88rem;
+      }
+
+      main {
+        padding: 24px 0 38px;
+      }
+
+      .intro {
+        padding: 22px 19px;
+        margin-bottom: 22px;
+      }
+
+      h1 {
+        font-size: clamp(1.8rem, 8vw, 2.25rem);
+      }
+
+      .section-title {
+        font-size: 1.45rem;
+      }
+
+      .services,
+      .why-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .card {
+        padding: 19px;
+      }
+
+      .contact-card {
+        padding: 21px 19px;
+      }
+
+      section.content-section {
+        margin-top: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#">Henrique Nunes</a>
+      <nav aria-label="Navegação principal">
+        <a href="#servicos">O que eu faço</a>
+        <a href="#porque">Por que trabalhar comigo?</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro">
+      <p class="eyebrow">Desenvolvedor freelancer · Jaboticabal – SP</p>
+      <h1>Olá! Eu sou Henrique Nunes.</h1>
+      <p>Desenvolvimento de sites, programação e soluções digitais para ajudar você a tirar suas ideias do papel.</p>
+    </div>
+
+    <section class="content-section" id="servicos">
+      <h2 class="section-title">O que eu faço</h2>
+      <div class="services">
+        <article class="card">
+          <h3>Sites em HTML, CSS e JavaScript</h3>
+          <p>Criação de páginas e sites organizados, adaptados para computadores e celulares.</p>
+        </article>
+        <article class="card">
+          <h3>Scripts e automações em Python</h3>
+          <p>Programas e automações para simplificar tarefas e processos.</p>
+        </article>
+        <article class="card">
+          <h3>Correção de erros e revisão de código</h3>
+          <p>Análise do código para identificar problemas e ajudar a corrigi-los.</p>
+        </article>
+        <article class="card">
+          <h3>Explicação de código passo a passo</h3>
+          <p>Explicações claras para entender como cada parte do código funciona.</p>
+        </article>
+        <article class="card">
+          <h3>Documentação e organização de projetos no GitHub</h3>
+          <p>Organização de arquivos e documentação para deixar projetos mais fáceis de entender.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="porque">
+      <h2 class="section-title">Por que trabalhar comigo?</h2>
+      <div class="why-list">
+        <div class="why-item">Comunicação clara durante o desenvolvimento.</div>
+        <div class="why-item">Atenção à organização e aos detalhes do projeto.</div>
+        <div class="why-item">Soluções pensadas de acordo com cada necessidade.</div>
+        <div class="why-item">Explicações simples sobre o que está sendo feito.</div>
+      </div>
+    </section>
+
+    <section class="content-section" id="contato">
+      <h2 class="section-title">Entre em contato</h2>
+      <div class="contact-card">
+        <p>Tem uma ideia ou precisa de ajuda com um projeto? Fale comigo.</p>
+        <div class="contact-line">
+          <span class="contact-label">Telefone</span>
+          <a href="tel:+5516992622386">+55 (16) 99262-2386</a>
+        </div>
+        <div class="contact-line">
+          <span class="contact-label">E-mail</span>
+          <a href="mailto:henriquehnos@gmail.com">henriquehnos@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">© 2026 Henrique Nunes. Todos os direitos reservados.</div>
+  </footer>
+</body>
+</html>
